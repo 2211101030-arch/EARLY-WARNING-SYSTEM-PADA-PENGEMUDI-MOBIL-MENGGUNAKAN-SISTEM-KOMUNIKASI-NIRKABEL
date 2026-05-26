@@ -1,0 +1,1 @@
+Proyek ini merupakan sistem transmitter dan receiver berbasis GNU Radio dan Python untuk mendukung penyebaran informasi peringatan dini (Early Warning System/EWS) melalui siaran radio FM menggunakan teknologi RBDS. Sistem mampu mengirimkan dan menerima audio serta data teks secara real-time menggunakan perangkat USRP, RTL-SDR, dan Raspberry Pi.
